@@ -1,2 +1,3 @@
 Version inicial
 Nueva funcionalidad
+Correccion de errores
